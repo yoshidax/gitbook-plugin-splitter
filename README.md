@@ -1,3 +1,5 @@
+
+
 gitbook-plugin-splitter
 ==============
 
@@ -32,7 +34,7 @@ $ gitbook install
 #### version 0.0.6 (2016-12-06T16:54:38)
 
 * fix: Fixed not to do anything when the width of the screen size was 600px or less (#6) 
-* fix: changed the position of the bar position from "localStorage" to "sessiongStorage" (#10)
+* fix: changed the position of the bar position from "localStorage" to "sessionStorage" (#10)
 
 #### version 0.0.6 (2015-11-06T16:54:38)
 
